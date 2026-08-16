@@ -1,0 +1,100 @@
+{
+  "products": [
+    {
+      "id": "prayer-chart",
+      "title": "جدول صلاتي التفاعلي",
+      "category": "products",
+      "categoryLabel": "منتجات",
+      "images": ["images/products/prayer.png"],
+      "description": "أداة تعليمية تساعد الطفل على متابعة الصلاة بطريقة عملية ومحببة.",
+      "price": "اطلب السعر",
+      "whatsappMsg": "مرحباً، أرغب في الاستفسار عن جدول صلاتي التفاعلي",
+      "available": true,
+      "featured": true
+    },
+    {
+      "id": "gift-boxes",
+      "title": "باقات هدايا مخصصة",
+      "category": "packaging",
+      "categoryLabel": "تغليف",
+      "images": ["images/products/gift-black.png", "images/products/gift-red.png"],
+      "description": "باقات هدايا بتفاصيل قابلة للتخصيص حسب المناسبة والهوية.",
+      "price": "اطلب السعر",
+      "whatsappMsg": "مرحباً، أرغب في الاستفسار عن باقات الهدايا المخصصة",
+      "available": true,
+      "featured": true
+    },
+    {
+      "id": "graduation-designs",
+      "title": "تصاميم التخرج",
+      "category": "print",
+      "categoryLabel": "مطبوعات",
+      "images": ["images/products/graduation-white.png", "images/products/graduation-greeting.png"],
+      "description": "تصاميم تهنئة وتخرج مناسبة للنشر والطباعة، قابلة للتخصيص.",
+      "price": "اطلب السعر",
+      "whatsappMsg": "مرحباً، أرغب في طلب تصميم تخرج",
+      "available": true,
+      "featured": true
+    },
+    {
+      "id": "wedding-invite",
+      "title": "دعوة حفل زفاف",
+      "category": "print",
+      "categoryLabel": "مطبوعات",
+      "images": ["images/products/wedding-invite.png", "images/products/wedding-print.png"],
+      "description": "دعوة أنيقة للمناسبات الخاصة مع تخصيص الأسماء والتاريخ والتفاصيل.",
+      "price": "اطلب السعر",
+      "whatsappMsg": "مرحباً، أرغب في طلب دعوة زفاف",
+      "available": true,
+      "featured": true
+    },
+    {
+      "id": "cv-cover",
+      "title": "غلاف سيرة ذاتية",
+      "category": "identity",
+      "categoryLabel": "هويات بصرية",
+      "images": ["images/products/cv-cover.png"],
+      "description": "غلاف بصري احترافي للسيرة الذاتية مناسب للعرض الرقمي والمنصات المهنية.",
+      "price": "اطلب السعر",
+      "whatsappMsg": "مرحباً، أرغب في طلب تصميم غلاف سيرة ذاتية",
+      "available": true,
+      "featured": true
+    },
+    {
+      "id": "red-announcement",
+      "title": "تصميم إعلان بصري",
+      "category": "social",
+      "categoryLabel": "أعمال أخرى",
+      "images": ["images/products/red-announcement.png"],
+      "description": "تصميم إعلاني واضح وجذاب مناسب للنشر الرقمي.",
+      "price": "اطلب السعر",
+      "whatsappMsg": "مرحباً، أرغب في الاستفسار عن تصميم إعلان",
+      "available": true,
+      "featured": true
+    },
+    {
+      "id": "secondary-greeting",
+      "title": "تصميم تهنئة",
+      "category": "social",
+      "categoryLabel": "أعمال أخرى",
+      "images": ["images/products/secondary-greeting.png"],
+      "description": "تصميم تهنئة مناسب للنشر والمشاركة، مع تخصيص النصوص والتفاصيل.",
+      "price": "اطلب السعر",
+      "whatsappMsg": "مرحباً، أرغب في طلب تصميم تهنئة",
+      "available": true,
+      "featured": false
+    },
+    {
+      "id": "graduation-print",
+      "title": "تصميم تخرج للطباعة",
+      "category": "print",
+      "categoryLabel": "مطبوعات",
+      "images": ["images/products/graduation-white-2.png"],
+      "description": "تصميم تخرج مهيأ للطباعة والاستخدام في المناسبة.",
+      "price": "اطلب السعر",
+      "whatsappMsg": "مرحباً، أرغب في طلب تصميم تخرج للطباعة",
+      "available": true,
+      "featured": false
+    }
+  ]
+}

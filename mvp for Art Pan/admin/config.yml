@@ -1,0 +1,40 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+locale: "ar"
+logo_url: "/images/logo-mark.png"
+
+collections:
+  - name: "catalog"
+    label: "المنتجات والمعرض"
+    files:
+      - file: "portfolio.json"
+        label: "إدارة المنتجات"
+        name: "products"
+        fields:
+          - label: "المنتجات"
+            name: "products"
+            widget: "list"
+            collapsed: true
+            summary: "{{title}}"
+            fields:
+              - { label: "اسم المنتج", name: "title", widget: "string" }
+              - { label: "معرّف المنتج", name: "id", widget: "string", hint: "إنجليزي بدون مسافات، مثال: wedding-invite" }
+              - { label: "الفئة", name: "category", widget: "select", options: [ { label: "منتجات يدوية", value: "handmade" }, { label: "هويات بصرية", value: "identity" }, { label: "دعوات ومناسبات", value: "events" }, { label: "سوشيال ميديا", value: "social" } ] }
+              - { label: "اسم الفئة الظاهر", name: "categoryLabel", widget: "string" }
+              - label: "صور المنتج"
+                name: "images"
+                widget: "list"
+                min: 1
+                hint: "أضيفي أي عدد من الصور. أول صورة هي صورة الغلاف."
+                field:
+                  label: "الصورة"
+                  name: "image"
+                  widget: "image"
+              - { label: "الوصف المختصر", name: "description", widget: "text" }
+              - { label: "السعر", name: "price", widget: "string", required: false }
+              - { label: "رسالة واتساب", name: "whatsappMsg", widget: "string", required: false }
+              - { label: "إظهار المنتج", name: "available", widget: "boolean", default: true }
